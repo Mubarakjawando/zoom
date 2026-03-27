@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoom Admin - Captured Logins</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="admin-panel">
+            <div id="adminLoginForm" class="admin-login">
+                <h2>Admin Login</h2>
+                <div class="input-group">
+                    <label for="adminEmail">Email</label>
+                    <input type="email" id="adminEmail" placeholder="admin@zoom.com">
+                </div>
+                <div class="input-group">
+                    <label for="adminPass">Password</label>
+                    <input type="password" id="adminPass" placeholder="admin123">
+                </div>
+                <button type="button" id="adminSubmit" class="submit-btn">Login</button>
+            </div>
+            <div id="adminDashboard" style="display: none;">
+                <h1>Admin Panel - Captured Credentials</h1>
+            <button id="clearBtn" class="clear-btn">Clear All</button>
+            <div id="credsList" class="creds-list"></div>
+                <button id="logoutBtn" class="clear-btn" style="background: #ff5a5f; margin-top: 20px;">Logout</button>
+                <a href="index.html" class="back-btn">Back to Login</a>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

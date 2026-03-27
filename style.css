@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(to bottom, #667eea 60%, #f8f9fa 60%);
+
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    max-width: 400px;
+    width: 90%;
+}
+
+.login-form, .admin-panel {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    color: #4387f4;
+    font-size: 2.5em;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333;
+    font-weight: 500;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4387f4;
+}
+
+.submit-btn, .clear-btn, .back-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #4387f4, #2d74f4);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.submit-btn:hover, .clear-btn:hover, .back-btn:hover {
+    transform: translateY(-2px);
+}
+
+.clear-btn, .back-btn {
+    background: #ff5a5f;
+    display: block;
+    margin: 20px auto 0;
+    width: auto;
+    padding: 10px 20px;
+}
+
+.back-btn {
+    background: #4387f4;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.error-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.error-overlay.hidden {
+    display: none;
+}
+
+.error-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    max-width: 400px;
+}
+
+.error-content h2 {
+    color: #ff5a5f;
+    margin-bottom: 10px;
+}
+
+.admin-login {
+    text-align: center;
+}
+
+.admin-login h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.admin-panel h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.creds-list {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-bottom: 20px;
+}
+
+.cred-item {
+    background: #f8f9fa;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border-left: 4px solid #4387f4;
+}
+
+.cred-item p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.empty-state {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+}
+
+@media (max-width: 480px) {
+    .login-form, .admin-panel {
+        padding: 30px 20px;
+    }
+    
+    .logo h1 {
+        font-size: 2em;
+    }
+}
